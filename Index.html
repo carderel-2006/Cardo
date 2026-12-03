@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgroNet</title>
+<link rel="stylesheet" href="Style.Css">
+</head>
+<body>
+
+<header>
+
+  <!-- Logo + nom + slogan -->
+  <div class="logo">
+    <!-- IMAGE 1 : logo AgroNet -->
+    <img src="Logo.jpeg" alt="Logo AgroNet" width="60">
+    <div>
+      <h1>AgroNet</h1>
+      <p>Cultivons aujourd'hui, récoltons demain.</p>
+    </div>
+  </div>
+
+  <!-- Menu : la page active a la classe "actif" -->
+  <nav>
+    <a href="#accueil" class="actif">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#produits">Produits</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Panier (utilisé par le JavaScript) -->
+  <p id="panier">🛒 Panier : 0 article(s)</p>
+
+
+</header>
+
+<main>
+
+  <section id="accueil">
+    <h2>Cultivons aujourd'hui, récoltons demain.</h2>
+    <p>AgroNet, votre partenaire pour une agriculture moderne, durable et prospère.</p>
+    <a href="#apropos">Découvrir plus →</a>
+
+    <!-- IMAGE 2 : photo principale, l'agricultrice avec sa caisse de légumes (images/hero.jpg) -->
+    <img src="ca.jpeg" alt="Agricultrice tenant une caisse de légumes frais" width="500">
+  </section>
+
+  <section id="apropos">
+    <h2>Une agriculture connectée pour un avenir meilleur</h2>
+
+    <!-- IMAGE 3 : main tenant une jeune plante dans la terre (images/about.jpg) -->
+    <img src="terre.jpeg" alt="Jeune plante dans une poignée de terre" width="400">
+
+    <p>AgroNet est une plateforme innovante dédiée à l'agriculture. Nous accompagnons les agriculteurs, soutenons la production locale et facilitons l'accès à des produits frais et de qualité.</p>
+
+    <ul>
+      <!-- IMAGES 4 à 8 (facultatif) : petites icônes devant chaque atout (images/icone-durable.png, etc.) -->
+      <li>🌱 Agriculture durable</li>
+      <li>🤝 Soutien aux agriculteurs</li>
+      <li>🚜 Produits frais et locaux</li>
+      <li>✅ Qualité garantie</li>
+      <li>🎧 Assistance 24/7</li>
+    </ul>
+
+    <h3>AgroNet en chiffres</h3>
+    <ul>
+      <li><strong>+10 000</strong> agriculteurs partenaires</li>
+      <li><strong>+500 T</strong> de produits écoulés</li>
+      <li><strong>+50 000</strong> clients satisfaits</li>
+    </ul>
+  </section>
+
+<section id="produits">
+
+  <!-- En-tête de la section -->
+  <div class="produits-haut">
+    <div>
+      <span class="etiquette">🌿 Nos Produits</span>
+      <h2>Une large gamme de fruits et légumes frais</h2>
+    </div>
+    <a href="#" class="bouton-contour">Voir tous les produits →</a>
+  </div>
+
+  <!-- Les cartes produits -->
+  <div class="produits-liste">
+
+    <div class="carte">
+      <img src="tomates.jpeg" alt="Tomates">
+      <h3>Tomates</h3>
+      <p class="prix">1 000 FCFA/kg</p>
+      <button class="ajouter">🛒 Ajouter</button>
+    </div>
+
+    <div class="carte">
+      <img src="Carottes.jpeg" alt="Carottes">
+      <h3>Carottes</h3>
+      <p class="prix">800 FCFA/kg</p>
+      <button class="ajouter">🛒 Ajouter</button>
+    </div>
+
+    <div class="carte">
+      <img src="Laitue.jpeg" alt="Laitue">
+      <h3>Laitue</h3>
+      <p class="prix">600 FCFA/pièce</p>
+      <button class="ajouter">🛒 Ajouter</button>
+    </div>
+
+    <div class="carte">
+      <img src="mangues.jpeg" alt="Mangues">
+      <h3>Mangues</h3>
+      <p class="prix">1 500 FCFA/kg</p>
+      <button class="ajouter">🛒 Ajouter</button>
+    </div>
+
+    <div class="carte">
+      <img src="Oranges.jpeg" alt="Oranges">
+      <h3>Oranges</h3>
+      <p class="prix">1 000 FCFA/kg</p>
+      <button class="ajouter">🛒 Ajouter</button>
+    </div>
+
+    <div class="carte">
+      <img src="Raisins.jpeg" alt="Raisins">
+      <h3>Raisins</h3>
+      <p class="prix">2 000 FCFA/kg</p>
+      <button class="ajouter">🛒 Ajouter</button>
+    </div>
+
+  </div>
+</section>
+
+  <section id="temoignages">
+    <h2>Ce que nos clients disent de nous</h2>
+
+    <!-- IMAGE 15 : photo de Marie, la cliente (images/marie.jpg) -->
+    <img src="do.jpeg" alt="Marie, cliente fidèle" width="80">
+
+    <blockquote>
+      « AgroNet m'a permis d'avoir des légumes frais et de qualité près de chez moi. Merci pour votre engagement ! »
+      <br>— Marie, cliente fidèle ★★★★★
+    </blockquote>
+  </section>
+
+  <section id="contact">
+    <h2>Restez informé !</h2>
+    <p>Recevez nos actualités, conseils et offres spéciales.</p>
+    <form id="formulaire">
+      <input type="email" placeholder="Votre adresse e-mail" required>
+      <button type="submit">S'abonner</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+</main>
+
+<footer>
+
+  <!-- Logo + nom -->
+  <div class="footer-logo">
+    <!-- IMAGE : logo blanc (images/logo-blanc.png) -->
+    <img src="Logo.jpeg" alt="Logo AgroNet" width="60">
+    <div>
+      <p class="footer-nom">AgroNet</p>
+      <p class="footer-phrase">Cultivons aujourd'hui, récoltons demain.</p>
+    </div>
+  </div>
+
+  <!-- Liens utiles -->
+  <div class="footer-bloc">
+    <h3>Liens utiles</h3>
+    <ul class="footer-liens">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#conseils">Conseils</a></li>
+      <li><a href="#produits">Produits</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Réseaux sociaux -->
+  <div class="footer-bloc">
+    <h3>Suivez-nous</h3>
+    <ul class="footer-reseaux">
+      <li><a href="#" aria-label="Facebook">f</a></li>
+      <li><a href="#" aria-label="Instagram">ig</a></li>
+      <li><a href="#" aria-label="YouTube">▶</a></li>
+      <li><a href="#" aria-label="TikTok">♪</a></li>
+    </ul>
+  </div>
+
+  <!-- Slogan -->
+  <p class="footer-slogan">🌿 Pour une agriculture<br>plus verte et plus prospère !</p>
+
+  <!-- Bas de page -->
+  <div class="footer-bas">
+    <p>© 2026 AgroNet. Tous droits réservés.</p>
+    <p>
+      <a href="#">Politique de confidentialité</a>
+      <a href="#">Conditions d'utilisation</a>
+    </p>
+  </div>
+
+</footer>
+ 
+<script src="Script.js"></script>
+
+</body>
+</html>

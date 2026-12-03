@@ -1,0 +1,495 @@
+/* ===== Base ===== */
+:root{
+  --vert-fonce:#0d3d17;
+  --vert:#1b6b27;
+  --vert-clair:#8cc63f;
+  --vert-pale:#e4f3c9;
+  --creme:#f3f1e3;
+  --texte:#1c2a1f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;color:var(--texte);background:#fbfbf6;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h2{color:var(--vert-fonce);font-size:1.8rem;line-height:1.2;margin-bottom:16px}
+section{padding:48px max(4%, calc((100% - 1100px) / 2))}
+
+/* ==========================================
+   EN-TÊTE (comme la maquette)
+   ========================================== */
+header{
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:10px 20px;
+  padding:12px max(4%, calc((100% - 1100px) / 2));
+  background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);
+  position:sticky;top:0;z-index:10;
+}
+
+/* Logo + nom + slogan, côte à côte */
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:50px}
+header h1{font-size:1.7rem;color:var(--vert);line-height:1;letter-spacing:-.5px}
+.logo p{font-size:.65rem;color:#5d6b60;margin-top:3px}
+
+/* Menu */
+header nav{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto;font-size:.95rem}
+header nav a{color:var(--texte);padding:8px 14px;border-radius:999px;font-weight:500;transition:.2s}
+header nav a:hover{background:var(--vert-pale);color:var(--vert-fonce)}
+
+/* Page active : pilule verte */
+header nav a.actif{background:var(--vert);color:#fff}
+
+/* Panier : petite pastille verte pâle */
+#panier{
+  font-size:.8rem;font-weight:600;
+  background:var(--vert-pale);color:var(--vert-fonce);
+  padding:6px 12px;border-radius:999px;
+}
+
+/* Bouton "Espace client" : vert foncé */
+.espace-client{
+  background:var(--vert-fonce);color:#fff;
+  padding:10px 20px;border-radius:999px;
+  font-weight:600;font-size:.9rem;transition:.2s;
+}
+.espace-client:hover{background:var(--vert)}
+
+/* ===== Accueil (bannière) ===== */
+#accueil{
+  display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:10px 30px;
+  background:linear-gradient(180deg,#e8f5cf,#fbfbf6);
+  padding-top:50px;padding-bottom:60px;
+}
+#accueil h2{font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-1px;color:var(--vert-fonce)}
+#accueil p{max-width:440px;font-size:1.05rem}
+#accueil > a{
+  justify-self:start;background:var(--vert);color:#fff;
+  padding:11px 24px;border-radius:999px;font-weight:600;transition:.2s;
+}
+#accueil > a:hover{background:var(--vert-fonce)}
+#accueil img{
+  grid-column:2;grid-row:1 / span 3;width:100%;max-height:420px;
+  object-fit:cover;border-radius:30px 160px 30px 30px;
+  box-shadow:0 8px 24px rgba(13,61,23,.2);
+}
+
+/* ===== À propos ===== */
+#apropos{max-width:100%}
+#apropos img{width:100%;max-width:400px;border-radius:24px;box-shadow:0 8px 24px rgba(13,61,23,.15);margin-bottom:20px}
+#apropos > p{color:#5d6b60;max-width:640px;margin-bottom:24px}
+
+/* Atouts (première liste) */
+#apropos ul:first-of-type{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;
+  background:var(--creme);padding:18px;border-radius:20px;margin-bottom:28px;
+}
+#apropos ul:first-of-type li{font-weight:600;font-size:.92rem;padding:8px 6px}
+
+/* Chiffres (seconde liste) */
+#apropos h3{color:var(--vert-fonce);margin-bottom:10px}
+#apropos ul:last-of-type{
+  display:flex;flex-wrap:wrap;gap:12px 36px;
+  background:var(--vert-pale);padding:22px 26px;border-radius:20px;
+}
+#apropos ul:last-of-type strong{display:block;font-size:1.7rem;color:var(--vert-fonce);line-height:1.1}
+#apropos ul:last-of-type li{font-size:.9rem;color:#4a5a4d}
+
+
+
+/* ===== Témoignages ===== */
+#temoignages{
+  background:linear-gradient(120deg,var(--vert-fonce),var(--vert));color:#fff;
+  margin:10px max(4%, calc((100% - 1100px) / 2));border-radius:24px;
+  padding:34px;
+}
+#temoignages h2{color:#fff}
+#temoignages img{width:80px;height:80px;border-radius:50%;object-fit:cover;border:3px solid #fff;margin-bottom:14px}
+#temoignages blockquote{font-style:italic;max-width:620px}
+
+/* ===== Newsletter ===== */
+#contact{text-align:center}
+#contact p{color:#4a5a4d;margin-bottom:16px}
+#contact form{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#contact input{
+  padding:12px 18px;min-width:260px;border:1px solid #c3d79c;
+  border-radius:999px;font-size:.95rem;outline:none;
+}
+#contact input:focus{border-color:var(--vert)}
+#contact button{
+  background:var(--vert);color:#fff;border:0;cursor:pointer;
+  padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s;
+}
+#contact button:hover{background:var(--vert-fonce)}
+
+/* ==========================================
+   9. PIED DE PAGE
+   ========================================== */
+
+/* Le fond vert foncé et l'espace autour */
+footer {
+  background-color: var(--vert-fonce);
+  color: white;
+  padding: 40px 25px 20px;
+}
+
+/* Les liens du pied de page sont blancs (et non verts) */
+footer a {
+  color: white;
+}
+
+footer a:hover {
+  color: #8cc63f; /* vert clair au survol */
+}
+
+/* --- Logo + nom (image à gauche, texte à droite) --- */
+.footer-logo {
+  display: flex;          /* place l'image et le texte côte à côte */
+  align-items: center;    /* aligne verticalement */
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.footer-nom {
+  font-size: 2.2rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.footer-phrase {
+  font-size: 0.9rem;
+  color: #c9dcc4;
+}
+
+/* --- Les blocs "Liens utiles" et "Suivez-nous" --- */
+.footer-bloc {
+  margin-bottom: 40px;
+}
+
+footer h3 {
+  color: white;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+/* Liens en 2 colonnes */
+.footer-liens {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 colonnes égales */
+  gap: 20px;
+  font-size: 1.1rem;
+}
+
+/* --- Icônes des réseaux sociaux (boutons ronds) --- */
+.footer-reseaux {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-reseaux a {
+  display: flex;
+  align-items: center;      /* centre le symbole verticalement */
+  justify-content: center;  /* et horizontalement */
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;       /* 50% = cercle */
+  background-color: rgba(255, 255, 255, 0.12); /* blanc très transparent */
+  font-weight: bold;
+}
+
+.footer-reseaux a:hover {
+  background-color: #8cc63f;
+  color: var(--vert-fonce);
+}
+
+/* --- Slogan vert en italique --- */
+.footer-slogan {
+  color: #8cc63f;
+  font-style: italic;
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+}
+
+/* --- Bas de page : ligne + copyright --- */
+.footer-bas {
+  border-top: 1px solid rgba(255, 255, 255, 0.2); /* la ligne de séparation */
+  padding-top: 20px;
+  font-size: 0.9rem;
+}
+
+.footer-bas p {
+  margin-bottom: 10px;
+}
+
+.footer-bas a {
+  text-decoration: underline;
+  margin-right: 15px;
+}
+
+
+/* ==========================================
+   9 bis. PIED DE PAGE SUR ORDINATEUR
+   Sur grand écran, les blocs passent côte à côte
+   ========================================== */
+
+@media (min-width: 800px) {
+  footer {
+    display: flex;
+    flex-wrap: wrap;               /* passe à la ligne si besoin */
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+
+  /* Le bas de page prend toute la largeur */
+  .footer-bas {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .footer-logo,
+  .footer-bloc,
+  .footer-slogan {
+    margin-bottom: 30px;
+  }
+}
+
+
+/* ===== Tablette ===== */
+@media (max-width:1000px){
+  #produits{grid-template-columns:repeat(3,1fr)}
+}
+
+/* ===== Mobile ===== */
+@media (max-width:700px){
+  header nav{margin-left:0;flex-basis:100%;order:4;overflow-x:auto;white-space:nowrap}
+  #accueil{grid-template-columns:1fr;text-align:left}
+  #accueil img{grid-column:1;grid-row:auto;order:-1;max-height:260px;border-radius:24px}
+  #produits{grid-template-columns:repeat(2,1fr)}
+  #temoignages{padding:24px}
+  #contact input{min-width:0;width:100%}
+}
+/* ==========================================
+   COULEURS DE FOND DE CHAQUE SECTION
+   ========================================== */
+
+/* Fond général de la page : vert très clair au lieu de blanc */
+body {
+  background-color: #eef6dc;
+}
+
+/* En-tête : blanc */
+header {
+  background-color: white;
+}
+
+/* Accueil : dégradé vert clair */
+#accueil {
+  background: linear-gradient(180deg, #cfe8a4, #e8f5cf);
+}
+
+/* À propos : crème */
+#apropos {
+  background-color: #f3f1e3;
+}
+
+/* La liste des atouts : cartes blanches */
+#apropos ul:first-of-type {
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 15px;
+}
+
+/* La liste des chiffres : vert pâle */
+#apropos ul:last-of-type {
+  background-color: var(--vert-pale);
+  padding: 15px 20px;
+  border-radius: 15px;
+}
+
+/* Produits : vert clair (les cartes blanches ressortent dessus) */
+#produits {
+  background-color: #dcefb9;
+}
+
+/* Témoignages : vert foncé (déjà défini, on le renforce) */
+#temoignages {
+  background-color: var(--vert);
+  color: white;
+}
+
+/* Newsletter : vert lime */
+#contact {
+  background-color: #cfe8a4;
+}
+
+/* Champ e-mail : blanc pour bien le voir */
+input {
+  background-color: white;
+}
+/* ==========================================
+   6. PRODUITS (version colorée)
+   ========================================== */
+
+/* Fond de la section : dégradé vert clair */
+#produits {
+  background: linear-gradient(180deg, #eef6dc, #cfe8a4);
+}
+
+/* Ligne du haut : titre à gauche, bouton à droite */
+.produits-haut {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Petite étiquette verte "Nos Produits" */
+.etiquette {
+  display: inline-block;
+  background-color: var(--vert-pale);
+  color: var(--vert);
+  font-weight: bold;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border-radius: 30px;
+  margin-bottom: 10px;
+}
+
+/* Bouton "Voir tous les produits" : blanc avec bord vert */
+.bouton-contour {
+  background-color: white;
+  color: var(--vert-fonce);
+  border: 2px solid var(--vert);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.bouton-contour:hover {
+  background-color: var(--vert);
+  color: white;
+}
+
+/* Les cartes sont côte à côte */
+.produits-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Une carte produit : blanche avec ombre */
+.carte {
+  width: 150px;
+  background-color: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(13, 61, 23, 0.15);
+  text-align: center;
+  padding-bottom: 15px;
+  overflow: hidden;       /* garde l'image dans les coins arrondis */
+}
+
+.carte img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.carte h3 {
+  font-size: 1rem;
+  color: var(--vert-fonce);
+}
+
+/* Prix en gris */
+.prix {
+  color: #6b776d;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+/* Bouton "Ajouter" vert */
+.ajouter {
+  background-color: var(--vert);
+  color: white;
+  padding: 7px 16px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.ajouter:hover {
+  background-color: var(--vert-fonce);
+}
+
+/* Téléphone : 2 cartes par ligne */
+@media (max-width: 600px) {
+  .carte {
+    width: 45%;
+  }
+}
+
+
+/* ==========================================
+   ANIMATION DES CARTES
+   ========================================== */
+
+/* --- 1. Au survol : la carte se soulève --- */
+.carte {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(13, 61, 23, 0.25);
+}
+
+/* L'image grossit un peu au survol */
+.carte img {
+  transition: transform 0.4s;
+}
+
+.carte:hover img {
+  transform: scale(1.1);
+}
+
+/* --- 2. Apparition au défilement ---
+   La classe "animee" est ajoutée par le JavaScript.
+   Sans JavaScript, les cartes restent visibles. */
+.carte.animee {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Quand la carte entre dans l'écran, "visible" est ajoutée */
+.carte.animee.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s, transform 0.6s, box-shadow 0.3s;
+}
+
+/* Le survol marche aussi après l'apparition */
+.carte.animee.visible:hover {
+  transform: translateY(-8px);
+}
+
+/* --- 3. Petit rebond (bouton "Ajouter" et panier) --- */
+@keyframes rebond {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+.ajouter.clic {
+  animation: rebond 0.3s;
+}
+
+#panier.change {
+  animation: rebond 0.3s;
+}
